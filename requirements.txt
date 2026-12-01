@@ -1,0 +1,9 @@
+pyspark
+scikit-learn
+nltk
+tensorflow
+numpy
+pandas
+scipy
+jupyter
+ipykernel
